@@ -1,0 +1,39 @@
+@import "tailwindcss";
+
+/* 令牌取自 docs/10-frigate-规格.md 第 1 节，全部由截图取色与量距得出 */
+@theme {
+  --color-app: #0a0a0a;
+  --color-rail: #131316;
+  --color-panel: #1c1c1f;
+  --color-panel-hi: #26262b;
+  --color-ink: #f2f2f2;
+  --color-ink-muted: #8b8b90;
+  --color-brand: #2563eb;
+  --color-alert: #dc2626;
+  --color-ok: #22c55e;
+
+  --radius-card: 8px;
+}
+
+html,
+body,
+#root {
+  height: 100%;
+}
+
+body {
+  margin: 0;
+  background: var(--color-app);
+  color: var(--color-ink);
+  font-family: ui-sans-serif, system-ui, -apple-system, "PingFang SC",
+    "Microsoft YaHei", sans-serif;
+  -webkit-font-smoothing: antialiased;
+}
+
+/* 截图中横向缩略图带没有可见滚动条 */
+.no-scrollbar::-webkit-scrollbar {
+  display: none;
+}
+.no-scrollbar {
+  scrollbar-width: none;
+}
